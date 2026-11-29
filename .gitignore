@@ -222,3 +222,7 @@ __marimo__/
 # Dataset and generated reports
 /data/
 /reports/
+
+# Trained weights are shared separately through Google Drive.
+*.pt
+*.pth

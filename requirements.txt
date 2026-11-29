@@ -2,3 +2,7 @@ pillow
 matplotlib
 pandas
 jupyter
+
+# CNN training; see README for the NVIDIA CUDA wheel index.
+torch==2.14.1
+torchvision==0.29.1
