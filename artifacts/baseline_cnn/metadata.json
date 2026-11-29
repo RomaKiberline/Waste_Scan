@@ -1,0 +1,65 @@
+{
+  "architecture": "waste_cnn_v1",
+  "class_names": [
+    "battery",
+    "biological",
+    "brown-glass",
+    "cardboard",
+    "clothes",
+    "green-glass",
+    "metal",
+    "paper",
+    "plastic",
+    "shoes",
+    "trash",
+    "white-glass"
+  ],
+  "preprocessing": {
+    "image_size": 128,
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "seed": 42,
+  "epochs": 15,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "patience": 5,
+  "workers": 0,
+  "smoke_test": false,
+  "device": "cuda",
+  "mixed_precision": true,
+  "torch_version": "2.14.1+cu126",
+  "train_images": 10838,
+  "val_images": 2328,
+  "training_class_counts": {
+    "battery": 661,
+    "biological": 689,
+    "brown-glass": 425,
+    "cardboard": 623,
+    "clothes": 3726,
+    "green-glass": 430,
+    "metal": 537,
+    "paper": 734,
+    "plastic": 603,
+    "shoes": 1383,
+    "trash": 487,
+    "white-glass": 540
+  },
+  "split_sha256": {
+    "train": "17bdd745f983adbfb844f9ba47102988459884f4063255316c2798c84ef169ab",
+    "val": "e199343e5b7e53d64a456fbdeb38a9ac8c4db87b7c9d9e3662c638d50fcaeabf"
+  },
+  "selection_metric": "validation_macro_f1",
+  "best_epoch": 15,
+  "val_loss": 0.6832593929316989,
+  "val_accuracy": 0.7736254295532646,
+  "val_macro_f1": 0.7194201280870218
+}
