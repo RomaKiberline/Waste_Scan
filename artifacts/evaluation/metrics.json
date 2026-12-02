@@ -1,0 +1,8 @@
+{
+  "test_images": 2327,
+  "accuracy": 0.7756768371293511,
+  "macro_precision": 0.7443713901118277,
+  "macro_recall": 0.7102035838041046,
+  "macro_f1": 0.7156960508699424,
+  "checkpoint_sha256": "cec146f1f6e78703e0f39bbc6b8d5a8f4c55517d2ac66b619d83312e7cf58be5"
+}

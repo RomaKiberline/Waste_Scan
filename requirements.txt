@@ -1,0 +1,9 @@
+pillow
+matplotlib
+pandas
+jupyter
+streamlit
+
+# CNN training; see README for the NVIDIA CUDA wheel index.
+torch==2.14.1
+torchvision==0.29.1
